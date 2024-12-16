@@ -1,0 +1,15 @@
+1. cd /home/usuario
+2. mkdir proyecto
+3. ls -la 
+4. rmdir temporal
+5. cp documento.txt /backup
+6. chmod 700 script.sh
+7. sudo chown admin datos.csv
+8. sudo chgrp staff informes.log
+9. chmod 666 publico.txt
+10. sort nombres.txt > nombres_ordenados.txt
+11. ls /inexistente 2> errores.log
+12. cat archivo.txt > todo.log 2>&1
+13. ps aux
+14. kill 12345 
+15. ps aux | grep firefox
